@@ -1,0 +1,14 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+**/input.txt
