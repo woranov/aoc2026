@@ -10,8 +10,12 @@ dev = [
     "pytest>=9.0.1",
 ]
 
-[tool.isort]
-profile = "black"
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E203"]
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 100
 
 [tool.pytest.ini_options]
 addopts = "--doctest-modules"
